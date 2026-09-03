@@ -1,4 +1,4 @@
-package mg.atlasss.henintsoa.paul.poketra_vy
+package com.henintsoapaul.poketravy
 
 import io.flutter.embedding.android.FlutterActivity
 
