@@ -97,12 +97,6 @@ class HiveService {
           expense.copyWith(categoryId: matchingCategory.id),
         );
       }
-
-      // Remove old expenses with invalid category IDs
-      if (expense.categoryId.isEmpty || expense.categoryId == 'tractor') {
-        await _expensesBox!.delete(expense.id);
-        continue;
-      }
     }
   }
 
