@@ -28,8 +28,8 @@ Given that the Categories screen is displayed, when the user selects an icon, th
 
 ### AC-002: 
 
-Given that the user enters a valid category name and selects an icon, when the user submits the creation form, then a new category must be 
-created.
+Given that the user enters a valid category name and selects an icon, when the user submits the creation form, then a new category must be created.
+
 ### AC-003: 
 
 Given that a category is successfully created, then it must appear at its correct alphabetical position in the list.
@@ -40,8 +40,7 @@ Given that a category is successfully created, then a success notification (Snac
 
 ### AC-005: 
 
-Given that the category name is empty or contains only whitespace, when the user attempts to create the category, then creation must be 
-prevented and appropriate feedback displayed.
+Given that the category name is empty or contains only whitespace, when the user attempts to create the category, then creation must be prevented and appropriate feedback displayed.
 
 ### AC-006: 
 
@@ -50,15 +49,12 @@ feedback displayed.
 
 ### AC-007: 
 
-Given that a category with the same name already exists, regardless of letter casing or leading/trailing whitespace, when the user 
-attempts to create another category with that name, then creation must be prevented.
+Given that a category with the same name already exists, regardless of letter casing or leading/trailing whitespace, when the user attempts to create another category with that name, then creation must be prevented.
 
 ### AC-008: 
 
-Given that the user enters a category name containing special characters, numbers, or internal spaces, when the user submits valid 
-information, then the category must be accepted.
+Given that the user enters a category name containing special characters, numbers, or internal spaces, when the user submits valid information, then the category must be accepted.
 
 ### AC-009: 
 
-Given that the user enters leading or trailing whitespace in a category name, when the category is successfully created, then the 
-stored and displayed name must not contain that whitespace.
+Given that the user enters leading or trailing whitespace in a category name, when the category is successfully created, then the stored and displayed name must not contain that whitespace.

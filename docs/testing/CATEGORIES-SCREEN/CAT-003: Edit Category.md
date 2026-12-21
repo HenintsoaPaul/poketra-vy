@@ -43,15 +43,13 @@ Given that the user enters an empty or whitespace-only name, when attempting to 
 Given that the user attempts to remove the category icon, then the modification must be prevented.
 
 ### AC-007: 
-Given that the user attempts to rename a category using the name of another existing category, regardless of letter casing or leading/
-trailing whitespace, then the modification must be prevented.
+Given that the user attempts to rename a category using the name of another existing category, regardless of letter casing or leading/trailing whitespace, then the modification must be prevented.
 
 ### AC-008: 
 Given that the user saves a category without changing its name, then the application must not treat its existing name as a duplicate.
 
 ### AC-009: 
-Given that the user enters leading or trailing whitespace in the category name, when changes are saved, then the stored and displayed 
-name must not contain that whitespace.
+Given that the user enters leading or trailing whitespace in the category name, when changes are saved, then the stored and displayed name must not contain that whitespace.
 
 ### AC-010: 
 Given that the user cancels editing, then the original category information must remain unchanged.

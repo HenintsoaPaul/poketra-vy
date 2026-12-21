@@ -27,6 +27,3 @@ Given that multiple categories exist, then they must be ordered alphabetically b
 
 ### AC-004: 
 Given categories with different letter casing, then their alphabetical ordering must remain case-insensitive.
-
-### AC-005: 
-Given that the user scrolls through the list, then all categories must remain accessible.
