@@ -48,27 +48,11 @@ class ExpenseListTile extends ConsumerWidget {
       confirmDismiss: (direction) async {
         return await showDialog<bool>(
           context: context,
-          builder: (context) => AlertDialog(
-            title: const Text('Delete Expense'),
-            content: const Text(
-              'Are you sure you want to delete this expense?',
-            ),
-            actions: [
-              TextButton(
-                onPressed: () => Navigator.of(context).pop(false),
-                child: const Text('Cancel'),
-              ),
-              TextButton(
-                onPressed: () => Navigator.of(context).pop(true),
-                style: TextButton.styleFrom(foregroundColor: Colors.red),
-                child: const Text('Delete'),
-              ),
-            ],
-          ),
+          builder: (context) => ExpenseDeleteAlertDialog(),
         );
       },
       child: ListTile(
-        contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 0),
 
         /// Expense Category Icon
         leading: CircleAvatar(
@@ -133,6 +117,33 @@ class ExpenseListTile extends ConsumerWidget {
           }
         },
       ),
+    );
+  }
+}
+
+class ExpenseDeleteAlertDialog extends StatelessWidget {
+  const ExpenseDeleteAlertDialog({
+    super.key,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return AlertDialog(
+      title: const Text('Delete Expense'),
+      content: const Text(
+        'Are you sure you want to delete this expense?',
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.of(context).pop(false),
+          child: const Text('Cancel'),
+        ),
+        TextButton(
+          onPressed: () => Navigator.of(context).pop(true),
+          style: TextButton.styleFrom(foregroundColor: Colors.red),
+          child: const Text('Delete'),
+        ),
+      ],
     );
   }
 }
