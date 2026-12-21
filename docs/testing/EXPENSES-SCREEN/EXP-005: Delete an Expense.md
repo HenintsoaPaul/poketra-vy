@@ -33,26 +33,12 @@ Given that an expense is deleted, when the application is restarted, then the de
 
 ### AC-005: Incomplete swipe gesture
 
-Given an existing expense,
-
-When the user performs a swipe gesture without completing the delete interaction,
-
-Then the expense must remain in the list and no deletion confirmation prompt must be displayed.
+Given an existing expense, When the user performs a swipe gesture without completing the delete interaction, Then the expense must remain in the list and no deletion confirmation prompt must be displayed.
 
 ### AC-006: Prevent overlapping confirmation dialogs
 
-Given that a deletion confirmation prompt is already displayed for an expense,
-
-When the user attempts to initiate another deletion on a different expense,
-
-Then another confirmation prompt must not be displayed while the current prompt is active.
+Given that a deletion confirmation prompt is already displayed for an expense, When the user attempts to initiate another deletion on a different expense, Then another confirmation prompt must not be displayed while the current prompt is active.
 
 ### AC-007: Display the correct expense details in the confirmation prompt
 
-Given multiple existing expenses,
-
-When the user initiates deletion of a specific expense,
-
-Then the confirmation prompt must display the details of the selected expense,
-
-And those details must correspond to the expense targeted by the deletion action.
+Given multiple existing expenses, When the user initiates deletion of a specific expense, Then the confirmation prompt must display the details of the selected expense, And those details must correspond to the expense targeted by the deletion action.
