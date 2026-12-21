@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/widget_previews.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:poketra_vy/core/models/category.dart';
@@ -8,6 +9,7 @@ import '../providers/expense_filter_provider.dart';
 import '../widgets/expense_list_tile.dart';
 import '../../../core/widgets/glass_container.dart';
 
+@Preview()
 class ExpensesListScreen extends ConsumerWidget {
   const ExpensesListScreen({super.key});
 
@@ -65,7 +67,7 @@ class ExpensesListScreen extends ConsumerWidget {
         // Expenses list
         Expanded(
           child: expenses.isEmpty
-              ? const Center(child: Text('No expenses yet'))
+              ? EmptyExpenseList()
               : _buildGroupedListView(expenses),
         ),
       ],
@@ -97,11 +99,12 @@ class ExpensesListScreen extends ConsumerWidget {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Date Header
+            /// Date Header
             Padding(
               padding: const EdgeInsets.fromLTRB(8, 24, 8, 12),
               child: Text(
-                DateFormat('EEEE, MMM dd').format(date),
+                // TODO: format depends on language
+                DateFormat('MMM dd, EEEE').format(date),
                 style: Theme.of(context).textTheme.titleSmall?.copyWith(
                   color: Theme.of(context).primaryColor,
                   fontWeight: FontWeight.bold,
@@ -109,7 +112,8 @@ class ExpensesListScreen extends ConsumerWidget {
                 ),
               ),
             ),
-            // Items in this group wrapped in Glass
+
+            /// Items in this group wrapped in Glass
             GlassContainer(
               opacity: 0.08,
               blur: 10,
@@ -139,5 +143,17 @@ class ExpensesListScreen extends ConsumerWidget {
         );
       },
     );
+  }
+}
+
+class EmptyExpenseList extends StatelessWidget {
+  const EmptyExpenseList({
+    super.key,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    // TODO: Special screen
+    return const Center(child: Text('No expenses yet'));
   }
 }
