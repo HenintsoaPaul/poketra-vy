@@ -11,6 +11,7 @@ I want to view my recorded expenses so that I can review my spending history.
 * All recorded expenses are displayed.
 * Each expense must display its relevant information.
 * Empty expense list shows a corresponding message.
+* Long expense descriptions are chunked using "..." at end if it more than 1 line.
 
 ## Acceptance Criteria
 
@@ -33,3 +34,7 @@ Given that expenses are displayed, Then each expense must display its relevant i
 ### AC-004:
 
 Given that no expense data has been recorded yet, When the user opens the Expense List screen, Then show the "EmptyExpenseList" with the corresponding message.
+
+### AC-005:
+
+Given that one or more expenses with long descriptions(more than 1 line) exist, When the user opens the Expense List screen, Then all recorded expenses are displayed, and long descriptions are chunking using "..." with it reaches the end of line so it doesn't overlap with the amount and currency informations.
